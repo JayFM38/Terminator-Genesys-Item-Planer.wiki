@@ -16,4 +16,5 @@ If u selected ur Setup press accept.
 
 Now you can see under "Boni Übersicht" the whole comparison betwenn your selected "old" and "new" Setups.
 
+![Neues Set](https://github.com/JayFM38/Terminator-Genesys-Item-Planer/blob/master/Terminator%20Genesys%20Item%20Planer/wiki/neuesSet.JPG)
 
