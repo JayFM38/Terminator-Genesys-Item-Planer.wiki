@@ -19,6 +19,6 @@ You also can let the generator consider amount of owned components. Just set the
 ![Owned](https://github.com/JayFM38/Terminator-Genesys-Item-Planer/blob/master/Terminator%20Genesys%20Item%20Planer/wiki/owned.JPG)
 
 Last but not least you can exclude leaderitems from auto generating.
-![Keep](https://github.com/JayFM38/Terminator-Genesys-Item-Planer/blob/master/Terminator%20Genesys%20Item%20Planer/wiki/altesSet.JPG)
+![Keep](https://github.com/JayFM38/Terminator-Genesys-Item-Planer/blob/master/Terminator%20Genesys%20Item%20Planer/wiki/neuesSet.JPG)
 
 Just select an item in the "neues Set" view an check the checkbox next to him. The auto generator now generates sets wieout changing this item.
