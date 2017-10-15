@@ -4,6 +4,7 @@ This Wiki should explain you how to use the Item Planer.
 
 First of all we seperate the main functions into following ones
 
-1. Compare leader-setups
-2. Check components
-3. Auto Configure Setup
+1. Explore leader items
+2. Compare leader setups
+3. Check components
+4. Auto Configure Setup
