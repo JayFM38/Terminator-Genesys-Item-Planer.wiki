@@ -1,0 +1,1 @@
+You can always see infos about bonuses and needed komponents of the acual selected item in the "Item Übersicht" view.
